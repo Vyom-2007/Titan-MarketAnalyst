@@ -170,7 +170,7 @@ Titan Investment Committee
 │   └── News gathering capability
 │
 └── ⚠️ Risk Assessor Agent (Basic)
-    └── Risk evaluation
+│   └── Risk evaluation
 ```
 
 ---
